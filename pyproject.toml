@@ -10,7 +10,9 @@ requires-python = ">=3.12,<3.13"
 dependencies = [
     "numpy (>=2.5.5,<3.0.0)",
     "pandas (>=3.1.2,<4.0.0)",
-    "scikit-learn (>=1.10.0,<2.0.0)"
+    "scikit-learn (>=1.10.0,<2.0.0)",
+    "scipy (>=1.18.1,<2.0.0)",
+    "matplotlib (>=3.11.2,<4.0.0)"
 ]
 
 [build-system]
@@ -23,5 +25,6 @@ package-mode = false
 [dependency-groups]
 dev = [
     "ipykernel (>=7.4.0,<8.0.0)",
-    "pytest (>=9.2.0,<10.0.0)"
+    "pytest (>=9.2.0,<10.0.0)",
+    "jupyterlab (>=4.7.0,<5.0.0)"
 ]
